@@ -1,0 +1,21 @@
+# node / pnpm
+node_modules/
+pnpm-lock.yaml
+
+# python / uv
+.venv/
+__pycache__/
+.uv/
+
+# local data
+data/
+logs/
+
+# env & secrets
+.env
+.env.*
+secrets.yaml
+
+# os/editor
+.DS_Store
+.vscode/
